@@ -21,7 +21,7 @@ Review date: 2026-11-29
 
 - Added Node smoke tests for form fields, privacy wording and generated issue URL.
 - Added PR-only workflow for JavaScript syntax and smoke tests.
-- CI result is pending until the PR workflow runs.
+- PR validation run [46177047595](https://github.com/nkrishnakarthik2007-hash/AIStudyBuddy/actions/runs/46177047595) passed JavaScript syntax and feedback smoke tests. No deployment was triggered.
 
 ## Exact next steps
 
