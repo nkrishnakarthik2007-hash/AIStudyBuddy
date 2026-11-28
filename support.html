@@ -1,1 +1,77 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Support — AI Buddy</title><link rel="stylesheet" href="styles.css"></head><body><header><a class="brand" href="index.html"><span class="mark">A</span> AI Buddy</a><nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header><main class="page"><p class="eyebrow">We're here to help</p><h1>AI Buddy Support</h1><p>Found a problem, have a suggestion, or need help using AI Buddy? Report it through the project’s GitHub page.</p><h2>Report a problem</h2><p>Open a GitHub issue and explain what happened. Include steps to reproduce the problem if possible. Do not post passwords, private conversations, medical details, or other sensitive information.</p><p><a class="button" href="https://github.com/nkrishnakarthik2007-hash/AIStudyBuddy/issues">Open support issues →</a></p><h2>About the project</h2><p>AI Buddy is an independent, free learning companion created by N. Krishna Karthik. It is designed to work within ChatGPT.</p></main><footer><span>© 2026 AI Buddy · N. Krishna Karthik</span><div><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="AI Buddy support and privacy-safe problem reports.">
+  <title>Support — AI Buddy</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .feedback-form{margin-top:24px;padding:24px;background:white;border:1px solid var(--line);border-radius:16px}
+    .feedback-form label{display:block;margin:16px 0 7px;font-weight:700}
+    .feedback-form input,.feedback-form select,.feedback-form textarea{display:block;width:100%;padding:12px 13px;border:1px solid #b9c5d8;border-radius:9px;background:white;color:var(--ink);font:inherit}
+    .feedback-form textarea{min-height:120px;resize:vertical}
+    .feedback-form input:focus-visible,.feedback-form select:focus-visible,.feedback-form textarea:focus-visible,.feedback-form button:focus-visible{outline:3px solid #315bd6;outline-offset:3px}
+    .feedback-consent{display:flex;align-items:flex-start;gap:10px;margin-top:20px;color:var(--ink);font-size:.92rem}
+    .feedback-consent input{width:18px;min-width:18px;margin:4px 0 0}
+    .feedback-status{min-height:1.5em;color:#8a3a15}
+    .privacy-note{padding:14px 16px;background:var(--pale);border-radius:10px;color:var(--ink);font-size:.9rem}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">A</span> AI Buddy</a>
+    <nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+  </header>
+
+  <main class="page">
+    <p class="eyebrow">We're here to help</p>
+    <h1>AI Buddy Support</h1>
+    <p>Found a problem, have a suggestion, or need help using AI Buddy? You can prepare a report below.</p>
+
+    <h2>Report a problem</h2>
+    <form class="feedback-form" id="feedback-form">
+      <label for="category">What is this about?</label>
+      <select id="category" required>
+        <option value="Bug report">Bug report</option>
+        <option value="Learning experience">Learning experience</option>
+        <option value="Accessibility">Accessibility</option>
+        <option value="Feature request">Feature request</option>
+        <option value="General feedback">General feedback</option>
+      </select>
+
+      <label for="summary">Short title</label>
+      <input id="summary" maxlength="120" required placeholder="A short summary of the problem">
+
+      <label for="description">What happened?</label>
+      <textarea id="description" maxlength="5000" required placeholder="Explain what you expected and what happened."></textarea>
+
+      <label for="steps">Steps to reproduce (optional)</label>
+      <textarea id="steps" maxlength="3000" placeholder="1. Open the page&#10;2. Select a feature&#10;3. Describe what happened"></textarea>
+
+      <label for="version">App version</label>
+      <input id="version" value="AI Buddy website — static site" readonly>
+
+      <p class="privacy-note">Privacy: this page does not collect analytics or attach browser logs, private conversations, prompts, files or personal data. Continuing opens a public GitHub issue draft containing only the fields above. Anyone can see an issue after you submit it. Review the draft and remove private information before submitting.</p>
+
+      <label class="feedback-consent" for="public-consent">
+        <input id="public-consent" type="checkbox" required>
+        <span>I understand this opens a public GitHub issue draft, and I will review it before submitting.</span>
+      </label>
+
+      <button class="button" type="submit">Review report on GitHub</button>
+      <p id="feedback-status" class="feedback-status" role="status" aria-live="polite"></p>
+    </form>
+
+    <h2>About the project</h2>
+    <p>AI Buddy is an independent, free learning companion created by N. Krishna Karthik. It is designed to work within ChatGPT.</p>
+  </main>
+
+  <footer>
+    <span>© 2026 AI Buddy · N. Krishna Karthik</span>
+    <div><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
+  </footer>
+  <script src="feedback.js" defer></script>
+</body>
+</html>
