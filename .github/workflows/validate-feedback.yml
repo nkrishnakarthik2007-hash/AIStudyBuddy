@@ -1,0 +1,22 @@
+name: Validate feedback form
+
+on:
+  pull_request:
+    paths:
+      - "support.html"
+      - "feedback.js"
+      - "tests/feedback-smoke.mjs"
+      - ".github/workflows/validate-feedback.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  feedback:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check JavaScript syntax
+        run: node --check feedback.js
+      - name: Test report draft and privacy wording
+        run: node tests/feedback-smoke.mjs
